@@ -29,4 +29,7 @@ rosrun gazebo_ros gazebo fttest.world --verbos
 
 4-killall gzserver;rosrun gazebo_ros  gazebo surena.world --verbose
 
+
+killall gzserver;rosrun gazebo_ros  gazebo imutest.world --verbose
+
  
