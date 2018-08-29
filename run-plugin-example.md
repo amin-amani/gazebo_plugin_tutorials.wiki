@@ -1,6 +1,6 @@
 1-in terminal export plugin path:
 
-export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:~/gazebo_plugin_tutorial/build
+export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:~/gazebo_plugin_tutorials/build
 
 2-go to example folder
 
