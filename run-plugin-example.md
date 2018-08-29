@@ -19,4 +19,13 @@ or
 
 rosrun gazebo_ros gazebo fttest.world --verbos
 
+to run surena:
+
+cd ~/gazebo_plugin_tutorials
+
+export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:~/gazebo_plugin_tutorials/build
+
+killall gzserver;rosrun gazebo_ros  gazebo surena.world --verbose
+
+ 
 
