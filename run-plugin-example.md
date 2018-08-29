@@ -20,12 +20,12 @@ or
 rosrun gazebo_ros gazebo fttest.world --verbos
 
 to run surena:
+1-copy surena model to .gazebo/models
 
-cd ~/gazebo_plugin_tutorials
+2-cd ~/gazebo_plugin_tutorials
 
-export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:~/gazebo_plugin_tutorials/build
+3-export GAZEBO_PLUGIN_PATH=${GAZEBO_PLUGIN_PATH}:~/gazebo_plugin_tutorials/build
 
-killall gzserver;rosrun gazebo_ros  gazebo surena.world --verbose
+4-killall gzserver;rosrun gazebo_ros  gazebo surena.world --verbose
 
  
-
