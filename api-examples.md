@@ -32,3 +32,7 @@ rosservice call /gazebo/set_model_state "model_state:
     angular:
       x: 0.0
   reference_frame: 'ground_plane'" 
+
+### link positions:
+
+rostopic echo /gazebo/link_state
