@@ -29,7 +29,13 @@ rosrun gazebo_ros gazebo fttest.world --verbos
 
 4-killall gzserver;rosrun gazebo_ros  gazebo surena.world --verbose
 
-
+### other worlds examples:
 killall gzserver;rosrun gazebo_ros  gazebo imutest.world --verbose
+
+killall gzserver;rosrun gazebo_ros  gazebo vactest.world --verbose
+
+killall gzserver;rosrun gazebo_ros  gazebo ft_test.world --verbose
+
+killall gzserver;rosrun gazebo_ros  gazebo model_push.world --verbose
 
  
