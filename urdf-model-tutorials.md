@@ -18,7 +18,33 @@
 ```
 
 ***
-Collisions:
+
+## Joints:
+
+The joint element has two attributes:
+
+    name (required)
+        Specifies a unique name of the joint 
+
+    type (required)
+        Specifies the type of joint, where type can be one of the following:
+            revolute - a hinge joint that rotates along the axis and has a limited range specified by the upper and lower limits.
+            continuous - a continuous hinge joint that rotates around the axis and has no upper and lower limits
+            prismatic - a sliding joint that slides along the axis, and has a limited range specified by the upper and lower limits.
+            fixed - This is not really a joint because it cannot move. All degrees of freedom are locked. This type of joint does not require the axis, calibration, dynamics, limits or safety_controller.
+            floating - This joint allows motion for all 6 degrees of freedom.
+            planar - This joint allows motion in a plane perpendicular to the axis. 
+
+```
+ <joint name="J3" type="prismatic">
+    <parent link="L2"/>
+    <child link="L3"/>
+    <limit effort="1000.0" lower="-0.38" upper="0" velocity="0.5"/>
+    <origin rpy="0 1.57 0" xyz="0.015 -0.015 0"/>
+  </joint>
+```
+## Collisions:
+
 you can define collisions inside visual
 
 ```
