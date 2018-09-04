@@ -2,7 +2,7 @@
 
 ***
 
-
+```
 <robot name="mybot_description">
 
  <link>
@@ -15,7 +15,7 @@
  </link>
 
 </robot>
-
+```
 
 ***
 
