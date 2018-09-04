@@ -21,6 +21,7 @@
 
 ## Joints:
 
+![joint ](https://github.com/amin-amani/gazebo_plugin_tutorials/blob/master/doc/joint.png)
 The joint element has two attributes:
 
 name (required)
