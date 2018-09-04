@@ -2,7 +2,7 @@
 
 ***
 
-<?xml version="1.0"?>
+
 <robot name="mybot_description">
 
  <link>
