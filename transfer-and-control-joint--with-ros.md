@@ -20,7 +20,7 @@ type: "position_controllers/JointPositionController"
 joint: J3
 pid: {p: 100.0, i: 0.01, d: 1.0}
 ```
-2.create luanch file
+### 2.create luanch file
 
 ```
 <launch>
