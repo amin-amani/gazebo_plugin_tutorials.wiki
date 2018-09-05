@@ -4,6 +4,27 @@ if we need to pass arguments to ros controller we have to create yaml file and s
 
 directory near urdf folder and create .yaml file inside of it.
 
+Joint Trajectory Action Controller for moving a set of joints along a joint space trajectory.
+
+Joint Spline Trajectory Controller for moving a set of joints along a joint space trajectory (deprecated, use the Joint Trajectory Action Controller instead).
+
+### Controller Types:
+
+* Joint Effort Controller for commanding an effort (force or torque) to a single joint.
+
+* Joint Velocity Controller for commanding velocities to a single joint.
+
+* Joint Position Controller for commanding positions to a single joint.
+
+* JT Cartesian Controller for commanding poses (cartesian positions) to the end effector, with redundancy control.
+
+* Cartesian Wrench Controller for commanding wrenches (cartesian forces and torques) to a chain of joints.
+
+* Cartesian Twist Controller for commanding twists (cartesian velocities) to a chain of joints.
+
+* Cartesian Pose Controller for commanding poses (cartesian positions) to a chain of joints. 
+
+
 if you have multiple files you can use JointGroupPositionController
 
 ```
