@@ -27,9 +27,9 @@ Joint Spline Trajectory Controller for moving a set of joints along a joint spac
 
 if you have multiple files you can use JointGroupPositionController
 
-<span style="color: green"> Some green text </span>
 
-```xml
+
+```
 type: "position_controllers/JointGroupPositionController"
 joints:
  - gripper_extension
