@@ -87,3 +87,12 @@ in to the .xacro file or main model file add transmition and  actuator
     </joint>
   </transmission>
 ```
+
+content tree 
+package
+* /config -> controller.yaml
+* /urdf   -> robot.xacro
+* /launch -> robot.launch
+* /meshes -> all mesh files files
+
+
