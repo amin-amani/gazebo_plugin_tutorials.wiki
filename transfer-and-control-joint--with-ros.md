@@ -45,5 +45,20 @@ pid: {p: 100.0, i: 0.01, d: 1.0}
           r2d2_head_controller
           --shutdown-timeout 3"/>
 </launch>
+
 ```
- 
+3.into .xacro file or main model file add transmition and  actuator
+
+```
+   <!-- This block connects the head_swivel joint to an actuator (motor), which informs both
+  simulation and visualization of the robot -->
+  <transmission name="aahead">
+    <type>transmission_interface/SimpleTransmission</type>
+    <actuator name="motor">
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+    <joint name="J3">
+      <hardwareInterface>PositionJointInterface</hardwareInterface>
+    </joint>
+  </transmission>
+```
