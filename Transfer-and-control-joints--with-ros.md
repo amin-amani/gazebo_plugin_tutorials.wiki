@@ -47,7 +47,9 @@ pid: {p: 100.0, i: 0.01, d: 1.0}
 </launch>
 
 ```
-3.into .xacro file or main model file add transmition and  actuator
+### 3.add transmition and actuator to urd model
+
+in to the .xacro file or main model file add transmition and  actuator
 
 ```
    <!-- This block connects the head_swivel joint to an actuator (motor), which informs both
