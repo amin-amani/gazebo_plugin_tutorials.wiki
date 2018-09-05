@@ -1,0 +1,49 @@
+1. Create yaml file:
+
+if we need to pass arguments to ros controller we have to create yaml file and set some parameters.create config 
+
+directory near urdf folder and create .yaml file inside of it.
+
+if you have multiple files you can use JointGroupPositionController
+
+```
+type: "position_controllers/JointGroupPositionController"
+joints:
+ - gripper_extension
+ - left_gripper_joint
+ - right_gripper_joint
+```
+
+if you have just one joint you can use this model:
+```
+type: "position_controllers/JointPositionController"
+joint: J3
+pid: {p: 100.0, i: 0.01, d: 1.0}
+```
+2.create luanch file
+
+```
+<launch>
+  <arg name="model" default="$(find aarobo)/urdf/mybot.xacro"/>
+  <arg name="rvizconfig" default="$(find urdf_tutorial)/rviz/urdf.rviz" />
+
+  <include file="$(find aarobo)/launch/gazebo.launch">
+    <arg name="model" value="$(arg model)" />
+  </include>
+
+  <node name="rviz" pkg="rviz" type="rviz" args="-d $(arg rvizconfig)" />
+
+  <rosparam command="load"
+            file="$(find aarobo)/config/joints.yaml"
+            ns="r2d2_joint_state_controller" />
+  <rosparam command="load"
+            file="$(find aarobo)/config/head.yaml"
+            ns="r2d2_head_controller" />
+
+  <node name="r2d2_controller_spawner" pkg="controller_manager" type="spawner"
+    args="r2d2_joint_state_controller
+          r2d2_head_controller
+          --shutdown-timeout 3"/>
+</launch>
+```
+ 
