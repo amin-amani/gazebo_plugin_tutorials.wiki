@@ -1,3 +1,17 @@
+### dependencies:
+
+ros-kinetic-diff-drive-controller
+
+ros-kinetic-forward-command-controller
+
+ros-kinetic-joint-state-controller
+
+ros-kinetic-position-controllers
+
+or simply just install:
+
+sudo apt-get install ros-kinetic-urdf-sim-tutorial 
+
 ### 1. Create yaml file:
 
 if we need to pass arguments to ros controller we have to create yaml file and set some parameters.create config 
