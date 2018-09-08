@@ -1,3 +1,8 @@
+ERROR: cannot launch node of type [controller_manager/spawner]: controller_manager
+ROS path [0]=/opt/ros/kinetic/share/ros
+ROS path [1]=/home/milad/software/Rostools/robot_project/src
+ROS path [2]=/opt/ros/kinetic/share
+
 ### dependencies:
 
 ros-kinetic-diff-drive-controller
