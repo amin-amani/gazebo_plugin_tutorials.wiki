@@ -8,7 +8,9 @@ when you put box in the model as base link for example , box center goes to main
 
 colision tag also is relative to frame and its not related to visual tag in link.
 
-in the initial state main fram is equal to main origin.
+in the initial state main fram is equal to main origin.when we make another link and crate joint , we specify joint 
+
+position by setting the joint origin value.attention in this step set joint origin  relative to parent frame.   
 
 
 ***
