@@ -1,5 +1,16 @@
 ## URDF Structure
 
+in your design imagin there is a frame placed in the origin.with origin tag you can specify any object location.  
+
+predefined box tag frame is in the midle of cube.
+
+when you put box in the model as base link for example , box center goes to main origin.
+
+colision tag also is relative to frame and its not related to visual tag in link.
+
+in the initial state main fram is equal to main origin.
+
+
 ***
 
 ```
