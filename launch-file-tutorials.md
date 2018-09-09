@@ -1,3 +1,6 @@
+Could not load controller 'joint1_position_controller' because controller type 'effort_controllers/JointPositionController' does not exist.
+
+sudo apt-get install ros-kinetic-effort-controllers
 
 robot namespace tag in xacro file must be same with lauch file "ns" tag
 
