@@ -77,3 +77,8 @@ rrbot:
 
 </launch>
 ```
+check out this spawn process initial position:
+```
+<node name="urdf_spawner" pkg="gazebo_ros" type="spawn_model"
+      args="-z 1.0 -unpause -urdf -model -x 0 -y 0 -z 0.1 robot -param robot_description" respawn="false" output="screen" />
+```
