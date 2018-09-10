@@ -1,6 +1,10 @@
 ## URDF Structure
 
-in your design imagin there is a frame placed in the origin.with origin tag you can specify any object location.  
+any object you in your model has a origin.the origin position specify in design time when you create a model in cad 
+
+softwar.for example imagin we want to create two link connected with a joint.
+
+with origin tag you can specify any object location.  
 
 predefined box tag frame is in the midle of cube.
 
