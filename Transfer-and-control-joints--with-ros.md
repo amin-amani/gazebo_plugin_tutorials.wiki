@@ -113,5 +113,6 @@ package
 * /urdf   -> robot.xacro
 * /launch -> robot.launch
 * /meshes -> all mesh files files
-
+to change pid values you can use rqt like following example:
+rosrun rqt_reconfigure rqt_reconfigure
 
