@@ -1,3 +1,5 @@
+if you see the error bellow, you have to install the following dependencies
+
 ERROR: cannot launch node of type [controller_manager/spawner]: controller_manager
 ROS path [0]=/opt/ros/kinetic/share/ros
 ROS path [1]=/home/milad/software/Rostools/robot_project/src
@@ -12,6 +14,8 @@ ros-kinetic-forward-command-controller
 ros-kinetic-joint-state-controller
 
 ros-kinetic-position-controllers
+
+ros-kinetic-effort-controllers
 
 or simply just install:
 
