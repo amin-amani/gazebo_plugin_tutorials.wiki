@@ -19,5 +19,6 @@ for running whole ROS packages you need to install the following tools for imu n
 
 
 2------
+
 sudo apt-get install libqt5serialport5-dev
 
