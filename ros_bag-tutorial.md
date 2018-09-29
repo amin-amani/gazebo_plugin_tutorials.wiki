@@ -3,6 +3,9 @@
 ~~~
 roscore
 ~~~
-2)
+2) In another terminal window write the following code:
+~~~
+rqt_bag
+~~~
 
 # How to open a .bag file
