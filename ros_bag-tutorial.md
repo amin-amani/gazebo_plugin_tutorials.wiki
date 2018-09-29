@@ -7,7 +7,9 @@ roscore
 ~~~
 rqt_bag
 ~~~
-you can easilly record the data by pressing the red bottom at the top of the screen.
+You can easily record the data by pressing the red bottom at the top of the screen.
+You can also log the data by _rosbag record_. For more information visit the following link:
+
 
 # How to open a .bag file
 You should follow the first and second step in the previous section. There is an opening icon at the top the rqt_bag screen which you can use it to open a specific .bag file. 
