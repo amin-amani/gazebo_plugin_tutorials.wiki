@@ -22,3 +22,11 @@ X is the name of your bag. Also you should contain address if the bag is not in 
 ~~~
 rostopic echo -b dataIMU.bag /mti/filter/orientation -p>data.txt
 ~~~
+Besides, you can just check the data in the terminal window by the following code:
+~~~
+rostopic echo -b X.bag /Ysensor -p>data.txt
+~~~
+for example:
+~~~
+rostopic echo -b dataIMU.bag /mti/filter/orientation -p
+~~~
