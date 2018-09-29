@@ -22,7 +22,7 @@ rostopic echo -b dataIMU.bag /mti/filter/orientation -p>data.txt
 ~~~
 Besides, you can just check the data in the terminal window by the following code:
 ~~~
-rostopic echo -b X.bag /Ysensor -p>data.txt
+rostopic echo -b X.bag /Ysensor -p
 ~~~
 for example:
 ~~~
