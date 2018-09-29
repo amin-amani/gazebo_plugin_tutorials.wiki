@@ -18,4 +18,4 @@ Use the general code below to create a .txt file:
 ~~~
 rostopic echo -b X.bag /Ysensor -p>data.txt
 ~~~
-
+X is the name of your bag. Also you should contain address if it is not in the home folder. You can easily find the appropriate Ysensor by Tab bottom. 
