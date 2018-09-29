@@ -11,4 +11,11 @@ you can easilly record the data by pressing the red bottom at the top of the scr
 
 # How to open a .bag file
 You should follow the first and second step in the previous section. There is an opening icon at the top the rqt_bag screen which you can use it to open a specific .bag file. 
+
 You can check the data record with several means. You can plot or check it out as raw numbers. Just right click on the data and select one of the options. One of the options is publishing the data. By choosing that option, you can easily extract the data you require.
+
+Use the general code below to create a .txt file:
+~~~
+rostopic echo -b X.bag /Ysensor -p>data.txt
+~~~
+
