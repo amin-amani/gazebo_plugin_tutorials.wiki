@@ -31,3 +31,13 @@ for example:
 ~~~
 rostopic echo -b dataIMU.bag /mti/filter/orientation -p
 ~~~
+
+# What is the data rate of data logging?
+It is possible to acquire the frequency of the data publishing by the following code:
+~~~
+rostopic hz [topic]
+~~~
+for example:
+~~~
+rostopic hz /turtle1/pose
+~~~
