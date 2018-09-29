@@ -9,7 +9,7 @@ rqt_bag
 ~~~
 You can easily record the data by pressing the red bottom at the top of the screen.
 You can also log the data by _rosbag record_. For more information visit the following link:
-
+http://wiki.ros.org/rosbag/Tutorials/Recording%20and%20playing%20back%20data
 
 # How to open a .bag file
 You should follow the first and second step in the previous section. There is an opening icon at the top the rqt_bag screen which you can use it to open a specific .bag file. 
