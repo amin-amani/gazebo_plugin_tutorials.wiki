@@ -41,3 +41,4 @@ for example:
 ~~~
 rostopic hz /turtle1/pose
 ~~~
+You can compare the data rate with the number of sensor data in the bag. They are the same. However, when we try to save huge amount of data, these data rates are not the same. We are trying to find out why.
