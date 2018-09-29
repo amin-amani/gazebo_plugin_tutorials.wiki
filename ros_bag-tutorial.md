@@ -3,9 +3,12 @@
 ~~~
 roscore
 ~~~
-2) In another terminal window write the following code:
+2) In another terminal window write the following code to open the rqt_bag:
 ~~~
 rqt_bag
 ~~~
+you can easilly record the data by pressing the red bottom at the top of the screen.
 
 # How to open a .bag file
+You should follow the first and second step in the previous section. There is an opening icon at the top the rqt_bag screen which you can use it to open a specific .bag file. 
+You can check the data record with several means. You can plot or check it out as raw numbers. Just right click on the data and select one of the options. One of the options is publishing the data. By choosing that option, you can easily extract the data you require.
