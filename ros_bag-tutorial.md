@@ -17,9 +17,9 @@ You should follow the first and second step in the previous section. There is an
 
 You can check the data record with several means. You can plot or check it out as raw numbers. Just right click on the data and select one of the options. One of the options is publishing the data. By choosing that option, you can easily extract the data you require. Use the general code below to create a .txt file:
 ~~~
-rostopic echo -b X.bag /Ysensor -p>data.txt
+rostopic echo -b X.bag /Ytopic -p>data.txt
 ~~~
-X is the name of your bag. Also you should contain address if the bag is not in the home folder. You can easily find the appropriate Ysensor by Tab bottom. For example, we used the following code to get the IMU data:
+X is the name of your bag. Also you should contain address if the bag is not in the home folder. You can easily find the appropriate Ytopic by Tab bottom. Also you can find the topic in the bag file. For example, we used the following code to get the IMU data:
 ~~~
 rostopic echo -b dataIMU.bag /mti/filter/orientation -p>data.txt
 ~~~
