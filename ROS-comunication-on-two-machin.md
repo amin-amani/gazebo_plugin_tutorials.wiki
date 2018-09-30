@@ -3,7 +3,7 @@ on master machine:
 amin@amin-pc:~$ hostname -I
 172.18.163.167 
 
-amin@amin-pc:~$export ROS_IP=172.18.163.167 
+amin@amin-pc:~$export ROS_IP=172.18.160.116 
 
 amin@amin-pc:~$ roscore
 
@@ -16,7 +16,7 @@ milad@milad-pc:~$ hostname -I
 
 milad@milad-pc:~$ export ROS_IP=172.18.163.166 
 
-milad@milad-pc:~$ export ROS_MASTER_URI=http://172.18.163.167:11311
+milad@milad-pc:~$ export ROS_MASTER_URI=http://172.18.160.116:11311
 
 
 now we are good to go!
