@@ -86,5 +86,14 @@ you can define collisions inside visual
 	<origin xyz="0 0 0.5" rpy="0 0 0"/>
 </collision>
 ```
-##  Ruls:
+##friction:
+you can add friction to a link 
+```
+<gazebo reference="Link_name">
+        <mu1>3</mu1>
+        <mu2>3</mu2>
+        <kp>2000000.0</kp>
+</gazebo>
+```
+##  Rules:
 * you can define one link for each model if you want more you have to define a joint.
