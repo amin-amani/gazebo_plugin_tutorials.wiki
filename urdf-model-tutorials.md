@@ -86,7 +86,8 @@ you can define collisions inside visual
 	<origin xyz="0 0 0.5" rpy="0 0 0"/>
 </collision>
 ```
-##friction:
+## Friction:
+
 you can add friction to a link 
 ```
 <gazebo reference="Link_name">
