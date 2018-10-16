@@ -1,10 +1,10 @@
 # Global Variables:
-Camel case starts with capital
+Camel case and starts with capital letter
 # Local Variables:
-Camel case starts with small letters
+Camel case and starts with small letter
 # Functions:
-Camel case starts with capital
+Camel case and starts with capital
 # Private Variables:
-Camel case starts with underline and small letters
+Camel case and starts with underline and small letters
 # Defines:
 All capital
