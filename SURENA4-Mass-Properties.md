@@ -6,7 +6,18 @@ Paye, paye1, basee, and FML0031
 ### Mass: 
 1.303 kg
 ### CoM (r to Ankle):
-(5.53,-1.19,-72.13)mm
+(5.53,-1.19,-72.13) mm
 ### Moments of inertia:
 Ixx = 0.0014958 kgm^2 /Ixy = -0.000011250 kgm^2/ Ixz = -0.00016454 kgm^2
 Iyy = 0.0027749 kgm^2 /Iyz = 0.000027586 kgm^2/ Izz = 0.00318576 kgm^2
+
+## LLeg_Ankle_Uni_Link:
+### Parts:
+Ankle Actuator version 16, Base_L, Part01a and 61900<3,4>
+### Mass: 
+2.190 kg
+### CoM (r to Ankle):
+(-28.67,1.71,57.24) mm
+### Moments of inertia:
+Ixx = 0.0246265 kgm^2 /Ixy = 0.00002450 kgm^2/ Ixz = -0.003959 kgm^2
+Iyy = 0.025964 kgm^2 /Iyz = 0.00054269 kgm^2/ Izz = 0.005362227 kgm^2
