@@ -24,13 +24,15 @@ Ankle Actuator version 16, Base_L, Part01a and 61900<3,4>
 Ixx = 0.0246265 kgm^2 /Ixy = 0.00002450 kgm^2/ Ixz = -0.003959 kgm^2
 Iyy = 0.025964 kgm^2 /Iyz = 0.00054269 kgm^2/ Izz = 0.005362227 kgm^2
 
-## LLeg_Ankle_Uni_Link:
+***
+
+## LLeg_Hip_Shank_Link:
 ### Parts:
-Ankle Actuator version 16, Base_L, Part01a and 61900<3,4>
+Knee Actuator Version 12, EPOS4_50-8-1 and 3, Middle-1, Shank_R_1, Shank_L_1
 ### Mass: 
-2.190 kg
+4.258 kg
 ### CoM (r to Ankle):
-(-28.67,1.71,57.24) mm
+(1.27, -1.39, -89.1) mm
 ### Moments of inertia:
-Ixx = 0.0246265 kgm^2 /Ixy = 0.00002450 kgm^2/ Ixz = -0.003959 kgm^2
-Iyy = 0.025964 kgm^2 /Iyz = 0.00054269 kgm^2/ Izz = 0.005362227 kgm^2
+Ixx = 0.052327454 kgm^2 /Ixy = -0.000017239 kgm^2/ Ixz = -0.000193494 kgm^2
+Iyy = 0.04916525 kgm^2 /Iyz = -0.00114349 kgm^2/ Izz = 0.00863469 kgm^2
