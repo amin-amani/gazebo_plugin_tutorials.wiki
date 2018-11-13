@@ -41,12 +41,24 @@ Iyy = 0.04916525 kgm^2 /Iyz = -0.00114349 kgm^2/ Izz = 0.00863469 kgm^2
 
 ## LLeg_Hip_Thigh_Link:
 ### Parts:
-Knee Actuator Version 12, EPOS4_50-8-1 and 3, Middle-1, Shank_R_1, Shank_L_1
+EPOS4_50-8-2 and -15-1, Thigh_LL_1-2, Thigh_RR-2
 ### Mass: 
-4.258 kg
+1.83 kg
 ### CoM (r to Ankle):
-(1.27, -1.39, -89.1) mm
+(1.55, -1.25, -188.43) mm
 ### Moments of inertia:
-Ixx = 0.052327454 kgm^2 /Ixy = -0.000017239 kgm^2/ Ixz = -0.000193494 kgm^2
-Iyy = 0.04916525 kgm^2 /Iyz = -0.00114349 kgm^2/ Izz = 0.00863469 kgm^2
+Ixx = 0.0273473 kgm^2 /Ixy = 0.000003578 kgm^2/ Ixz = -0.000021461 kgm^2
+Iyy = 0.02594074 kgm^2 /Iyz = -0.000278176 kgm^2/ Izz = 0.006012655 kgm^2
 
+***
+
+## LLeg_Hip_Uni_Link:
+### Parts:
+EPOS4_50-8-2 and -15-1, Thigh_LL_1-2, Thigh_RR-2
+### Mass: 
+1.83 kg
+### CoM (r to Ankle):
+(1.55, -1.25, -188.43) mm
+### Moments of inertia:
+Ixx = 0.0273473 kgm^2 /Ixy = 0.000003578 kgm^2/ Ixz = -0.000021461 kgm^2
+Iyy = 0.02594074 kgm^2 /Iyz = -0.000278176 kgm^2/ Izz = 0.006012655 kgm^2
