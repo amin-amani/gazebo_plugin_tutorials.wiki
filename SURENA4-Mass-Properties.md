@@ -65,7 +65,7 @@ Iyy = 0.00154062 kgm^2 /Iyz = -0.000001397 kgm^2/ Izz = 0.0225944 kgm^2
 
 ***
 
-## LLeg_Hip_Uni_Link:
+## LLeg_HipY_Link:
 ### Parts:
 Hip Pitch Actuator, --Square Shape-Left-1
 ### Mass: 
