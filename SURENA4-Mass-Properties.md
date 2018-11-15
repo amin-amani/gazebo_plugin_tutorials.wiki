@@ -67,11 +67,24 @@ Iyy = 0.00154062 kgm^2 /Iyz = -0.000001397 kgm^2/ Izz = 0.0225944 kgm^2
 
 ## LLeg_HipY_Link:
 ### Parts:
-Hip Pitch Actuator, --Square Shape-Left-1
+Hip Roll Actuator, New Ushape, UshapeLeft
 ### Mass: 
-1.014 kg
-### CoM (r to Ankle):
-(-2.98, 2.06, -0.37) mm
+1.131 kg
+### CoM (r to HipYaw):
+(-66.85, 0.0, -59.23) mm
 ### Moments of inertia:
-Ixx = 0.0015415 kgm^2 /Ixy = 0.000015461 kgm^2/ Ixz = 0.00003014 kgm^2
-Iyy = 0.00154062 kgm^2 /Iyz = -0.000001397 kgm^2/ Izz = 0.0225944 kgm^2
+Ixx = 0.004487042 kgm^2 /Ixy = -0.000025815 kgm^2/ Ixz = 0.003183 kgm^2
+Iyy = 0.009693523 kgm^2 /Iyz = -0.000011741 kgm^2/ Izz = 0.00627720 kgm^2
+
+***
+
+## Pelvis:
+### Parts:
+Pelvis, Hip Yaw Actuator (left and right), Yaw little link (left and right)
+### Mass: 
+2.300 kg
+### CoM (r to Ground):
+(-51.73, 0.0, 972.7) mm
+### Moments of inertia:
+Ixx = 0.00136494 kgm^2 /Ixy = 0.00006825 kgm^2/ Ixz = -0.00036084 kgm^2
+Iyy = 0.00671705 kgm^2 /Iyz = -0.000088686 kgm^2/ Izz = 0.001752178 kgm^2
