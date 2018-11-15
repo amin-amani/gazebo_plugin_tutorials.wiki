@@ -57,7 +57,7 @@ Iyy = 0.02594074 kgm^2 /Iyz = -0.000278176 kgm^2/ Izz = 0.006012655 kgm^2
 Hip Pitch Actuator, --Square Shape-Left-1
 ### Mass: 
 1.014 kg
-### CoM (relative to Ankle):
+### CoM (relative to HipRoll):
 (-2.98, 2.06, -0.37) mm
 ### Moments of inertia:
 Ixx = 0.0015415 kgm^2 /Ixy = 0.000015461 kgm^2/ Ixz = 0.00003014 kgm^2
