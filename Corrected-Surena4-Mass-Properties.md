@@ -66,6 +66,8 @@ Iyy = 0.001753 kgm^2 /Iyz = -0.000002 kgm^2/ Izz = 0.025712 kgm^2
 ***
 
 ## LLeg_HipY_Link:
+### Parent:
+Pelvis: (-51.7,0,927.7) mm
 ### Parts:
 Hip Roll Actuator, New Ushape, UshapeLeft
 ### Mass: 
@@ -79,6 +81,8 @@ Iyy = 0.011031 kgm^2 /Iyz = -0.000013 kgm^2/ Izz = 0.007143 kgm^2
 ***
 
 ## Pelvis:
+### Parent:
+Ground: (-51.7,0,927.7) mm
 ### Parts:
 Pelvis, Hip Yaw Actuator (left and right), Yaw little link (left and right)
 ### Mass: 
