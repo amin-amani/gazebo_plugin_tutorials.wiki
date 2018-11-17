@@ -60,8 +60,8 @@ Hip Pitch Actuator, --Square Shape-Left-1
 ### CoM (relative to HipRoll):
 (-2.98, 2.06, -0.37) mm
 ### Moments of inertia:
-Ixx = 0.0015415 kgm^2 /Ixy = 0.000015461 kgm^2/ Ixz = 0.00003014 kgm^2
-Iyy = 0.00154062 kgm^2 /Iyz = -0.000001397 kgm^2/ Izz = 0.0225944 kgm^2
+Ixx = 0.001754 kgm^2 /Ixy = 0.000017 kgm^2/ Ixz = 0.000034 kgm^2
+Iyy = 0.001753 kgm^2 /Iyz = -0.000002 kgm^2/ Izz = 0.025712 kgm^2
 
 ***
 
