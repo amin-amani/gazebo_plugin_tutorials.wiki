@@ -73,8 +73,21 @@ Hip Roll Actuator, New Ushape, UshapeLeft
 ### CoM (relative to HipYaw):
 (-66.85, 0.0, -59.23) mm
 ### Moments of inertia:
-Ixx = 0.004487042 kgm^2 /Ixy = -0.000025815 kgm^2/ Ixz = 0.003183 kgm^2
-Iyy = 0.009693523 kgm^2 /Iyz = -0.000011741 kgm^2/ Izz = 0.00627720 kgm^2
+Ixx = 0.005106 kgm^2 /Ixy = -0.000029 kgm^2/ Ixz = 0.003622 kgm^2
+Iyy = 0.011031 kgm^2 /Iyz = -0.000013 kgm^2/ Izz = 0.007143 kgm^2
+
+***
+
+## Pelvis:
+### Parts:
+Pelvis, Hip Yaw Actuator (left and right), Yaw little link (left and right)
+### Mass: 
+2.300 kg
+### CoM (relative to Ground):
+(-51.73, 0.0, 972.7) mm
+### Moments of inertia:
+Ixx = 0.00136494 kgm^2 /Ixy = 0.00006825 kgm^2/ Ixz = -0.00036084 kgm^2
+Iyy = 0.00671705 kgm^2 /Iyz = -0.000088686 kgm^2/ Izz = 0.001752178 kgm^2
 
 ***
 
