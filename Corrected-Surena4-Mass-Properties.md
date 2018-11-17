@@ -4,7 +4,7 @@
 ### Parts:
 Paye, paye1, basee, and FML0031
 ### Mass: 
-1.303 kg
+1.48 kg
 ### CoM (relative to Ankle):
 (5.53,-1.19,-72.13) mm
 ### Moments of inertia:
@@ -17,7 +17,7 @@ Iyy = 0.0027749 kgm^2 /Iyz = 0.000027586 kgm^2/ Izz = 0.00318576 kgm^2
 ### Parts:
 Ankle Actuator version 16, Base_L, Part01a and 61900<3,4>
 ### Mass: 
-2.190 kg
+2.49 kg
 ### CoM (relative to Ankle):
 (-28.67,1.71,57.24) mm
 ### Moments of inertia:
@@ -30,7 +30,7 @@ Iyy = 0.025964 kgm^2 /Iyz = 0.00054269 kgm^2/ Izz = 0.005362227 kgm^2
 ### Parts:
 Knee Actuator Version 12, EPOS4_50-8-1 and 3, Middle-1, Shank_R_1, Shank_L_1
 ### Mass: 
-4.258 kg
+4.85 kg
 ### CoM (relative to Ankle):
 (1.27, -1.39, -89.1) mm
 ### Moments of inertia:
@@ -43,7 +43,7 @@ Iyy = 0.04916525 kgm^2 /Iyz = -0.00114349 kgm^2/ Izz = 0.00863469 kgm^2
 ### Parts:
 EPOS4_50-8-2 and -15-1, Thigh_LL_1-2, Thigh_RR-2
 ### Mass: 
-1.83 kg
+2.08 kg
 ### CoM (relative to Ankle):
 (1.55, -1.25, -188.43) mm
 ### Moments of inertia:
@@ -56,7 +56,7 @@ Iyy = 0.02594074 kgm^2 /Iyz = -0.000278176 kgm^2/ Izz = 0.006012655 kgm^2
 ### Parts:
 Hip Pitch Actuator, --Square Shape-Left-1
 ### Mass: 
-1.014 kg
+1.15 kg
 ### CoM (relative to HipRoll):
 (-2.98, 2.06, -0.37) mm
 ### Moments of inertia:
@@ -69,7 +69,7 @@ Iyy = 0.00154062 kgm^2 /Iyz = -0.000001397 kgm^2/ Izz = 0.0225944 kgm^2
 ### Parts:
 Hip Roll Actuator, New Ushape, UshapeLeft
 ### Mass: 
-1.131 kg
+1.29 kg
 ### CoM (relative to HipYaw):
 (-66.85, 0.0, -59.23) mm
 ### Moments of inertia:
