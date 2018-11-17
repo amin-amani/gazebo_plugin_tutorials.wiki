@@ -47,8 +47,8 @@ EPOS4_50-8-2 and -15-1, Thigh_LL_1-2, Thigh_RR-2
 ### CoM (relative to Ankle):
 (1.55, -1.25, -188.43) mm
 ### Moments of inertia:
-Ixx = 0.0273473 kgm^2 /Ixy = 0.000003578 kgm^2/ Ixz = -0.000021461 kgm^2
-Iyy = 0.02594074 kgm^2 /Iyz = -0.000278176 kgm^2/ Izz = 0.006012655 kgm^2
+Ixx = 0.031121 kgm^2 /Ixy = 0.000004 kgm^2/ Ixz = -0.000024 kgm^2
+Iyy = 0.029521 kgm^2 /Iyz = -0.000317 kgm^2/ Izz = 0.006842 kgm^2
 
 ***
 
