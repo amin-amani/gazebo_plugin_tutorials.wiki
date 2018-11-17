@@ -8,8 +8,8 @@ Paye, paye1, basee, and FML0031
 ### CoM (relative to Ankle):
 (5.53,-1.19,-72.13) mm
 ### Moments of inertia:
-Ixx = 0.0014958 kgm^2 /Ixy = -0.000011250 kgm^2/ Ixz = -0.00016454 kgm^2
-Iyy = 0.0027749 kgm^2 /Iyz = 0.000027586 kgm^2/ Izz = 0.00318576 kgm^2
+Ixx = 0.001702 kgm^2 /Ixy = -0.000013 kgm^2/ Ixz = -0.000187 kgm^2
+Iyy = 0.003158 kgm^2 /Iyz = 0.000031 kgm^2/ Izz = 0.003625 kgm^2
 
 ***
 
@@ -21,8 +21,8 @@ Ankle Actuator version 16, Base_L, Part01a and 61900<3,4>
 ### CoM (relative to Ankle):
 (-28.67,1.71,57.24) mm
 ### Moments of inertia:
-Ixx = 0.0246265 kgm^2 /Ixy = 0.00002450 kgm^2/ Ixz = -0.003959 kgm^2
-Iyy = 0.025964 kgm^2 /Iyz = 0.00054269 kgm^2/ Izz = 0.005362227 kgm^2
+Ixx = 0.028025 kgm^2 /Ixy = 0.000028 kgm^2/ Ixz = -0.004505 kgm^2
+Iyy = 0.029547 kgm^2 /Iyz = 0.000618 kgm^2/ Izz = 0.006102 kgm^2
 
 ***
 
