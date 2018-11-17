@@ -95,13 +95,26 @@ Iyy = 0.00671705 kgm^2 /Iyz = -0.000088686 kgm^2/ Izz = 0.001752178 kgm^2
 
 ***
 
-## Pelvis:
+## Waist1:
 ### Parts:
-Pelvis, Hip Yaw Actuator (left and right), Yaw little link (left and right)
+Base-Pelvis, Connector2, Cylinder1, trunk-actuator 16-1 (/c, /h, /k, and /m)
 ### Mass: 
-2.300 kg
-### CoM (relative to Ground):
-(-51.73, 0.0, 972.7) mm
+1.15 kg
+### CoM (relative to WaistJYaw):
+(15.22, 8, 129) mm
 ### Moments of inertia:
-Ixx = 0.00136494 kgm^2 /Ixy = 0.00006825 kgm^2/ Ixz = -0.00036084 kgm^2
-Iyy = 0.00671705 kgm^2 /Iyz = -0.000088686 kgm^2/ Izz = 0.001752178 kgm^2
+Ixx = 0.0051930 kgm^2 /Ixy = -0.000046125 kgm^2/ Ixz = 0.00134152 kgm^2
+Iyy = 0.005931 kgm^2 /Iyz = 0.00001796 kgm^2/ Izz = 0.001888 kgm^2
+
+***
+
+## Waist2:
+### Parts:
+Base-Pelvis, Connector2, Cylinder1, trunk-actuator 16-1 (/c, /h, /k, and /m)
+### Mass: 
+1.15 kg
+### CoM (relative to WaistJYaw):
+(15.22, 8, 129) mm
+### Moments of inertia:
+Ixx = 0.0051930 kgm^2 /Ixy = -0.000046125 kgm^2/ Ixz = 0.00134152 kgm^2
+Iyy = 0.005931 kgm^2 /Iyz = 0.00001796 kgm^2/ Izz = 0.001888 kgm^2
