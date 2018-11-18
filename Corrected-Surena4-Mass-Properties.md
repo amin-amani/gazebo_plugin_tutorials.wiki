@@ -113,8 +113,34 @@ Iyy = 0.005931 kgm^2 /Iyz = 0.00001796 kgm^2/ Izz = 0.001888 kgm^2
 bearing1, FR05, FR08-H1*2, Head-carbon, MX-106T*3, neck Actuator, battry cage, battry1,2, box-electronic, final-torso (all), fix1 (all), inner parts, laptop phantom, shoulder, tubeqqo, PCB pannel, trunk-actuator,
 ### Mass: 
 12.832 kg
-### CoM (relative to WaistJYaw):
+### CoM (relative to WaistJ2):
 (-15.93, -4.45, 169.34) mm
 ### Moments of inertia:
 Ixx = 0.233950437 kgm^2 /Ixy = -0.000513193 kgm^2/ Ixz = -0.009826588 kgm^2
 Iyy = 0.209591251 kgm^2 /Iyz = 0.000835596 kgm^2/ Izz = 0.164625467 kgm^2
+
+***
+
+## LARM_Pitch:
+### Parts:
+Pitch-connector1,2,3, shoulder-actuator-version18
+### Mass: 
+1.162 kg
+### CoM (relative to Arm2CoordinateSystem (shoulder)):
+(-9.73, -10.82, 0) mm
+### Moments of inertia:
+Ixx = 0.001332 kgm^2 /Ixy = -0.000003 kgm^2/ Ixz = 0.00007619 kgm^2
+Iyy = 0.0017 kgm^2 /Iyz = -0.0000128 kgm^2/ Izz = 0.001964 kgm^2
+
+***
+
+## LARM_Roll:
+### Parts:
+HarmonicShell,motorcap,Yawfix1,2,3, RollYaw1, RollYaw2
+### Mass: 
+0.727 kg
+### CoM (relative to Arm2CoordinateSystem (shoulder)):
+(1, -4.1, -90.35) mm
+### Moments of inertia:
+Ixx = 0.001536 kgm^2 /Ixy = -0.000001736 kgm^2/ Ixz = -0.00003129 kgm^2
+Iyy = 0.001820 kgm^2 /Iyz = 0.00002838 kgm^2/ Izz = 0.001210 kgm^2
