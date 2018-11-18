@@ -110,11 +110,11 @@ Iyy = 0.005931 kgm^2 /Iyz = 0.00001796 kgm^2/ Izz = 0.001888 kgm^2
 
 ## Waist2:
 ### Parts:
-Base-Pelvis, Connector2, Cylinder1, trunk-actuator 16-1 (/c, /h, /k, and /m)
+bearing1, FR05, FR08-H1*2, Head-carbon, MX-106T*3, neck Actuator, battry cage, battry1,2, box-electronic, final-torso (all), fix1 (all), inner parts, laptop phantom, shoulder, tubeqqo, PCB pannel, trunk-actuator,
 ### Mass: 
-1.15 kg
+12.832 kg
 ### CoM (relative to WaistJYaw):
-(15.22, 8, 129) mm
+(-15.93, -4.45, 169.34) mm
 ### Moments of inertia:
-Ixx = 0.0051930 kgm^2 /Ixy = -0.000046125 kgm^2/ Ixz = 0.00134152 kgm^2
-Iyy = 0.005931 kgm^2 /Iyz = 0.00001796 kgm^2/ Izz = 0.001888 kgm^2
+Ixx = 0.233950437 kgm^2 /Ixy = -0.000513193 kgm^2/ Ixz = -0.009826588 kgm^2
+Iyy = 0.209591251 kgm^2 /Iyz = 0.000835596 kgm^2/ Izz = 0.164625467 kgm^2
