@@ -144,3 +144,27 @@ HarmonicShell,motorcap,Yawfix1,2,3, RollYaw1, RollYaw2
 ### Moments of inertia:
 Ixx = 0.001536 kgm^2 /Ixy = -0.000001736 kgm^2/ Ixz = -0.00003129 kgm^2
 Iyy = 0.001820 kgm^2 /Iyz = 0.00002838 kgm^2/ Izz = 0.001210 kgm^2
+
+***
+
+## LARM_Yaw:
+### Parts:
+Elbow verssion8, elbow-shoulder-link2, elbow-shoulder-link1, yaw-fix
+### Mass: 
+0.846 kg
+### CoM (relative to Arm2CoordinateSystem (shoulder)):
+(3, -5.5, -233) mm
+### Moments of inertia:
+Ixx = 0.00170 kgm^2 /Ixy = -0.000007035 kgm^2/ Ixz = -0.000010246 kgm^2
+Iyy = 0.001308 kgm^2 /Iyz = 0.000014035 kgm^2/ Izz = 0.0009232 kgm^2
+
+## LARM_forearm:
+### Parts:
+elbow-front-end, connector-down, connector-up,elow-link2,elow-link3,fist-connectin,first-plane,forearm Cage,linear bearings, MX106*3,ushap 1-1 1-2,tube,steel shafts,gears, pulley
+### Mass: 
+1.243 kg
+### CoM (relative to elbow):
+(0.3, 0.6, -151.4) mm
+### Moments of inertia:
+Ixx = 0.008731 kgm^2 /Ixy = -0.000005257 kgm^2/ Ixz = -0.000009538 kgm^2
+Iyy = 0.008629 kgm^2 /Iyz = -0.00008083 kgm^2/ Izz = 0.0008684 kgm^2
