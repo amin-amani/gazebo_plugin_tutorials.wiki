@@ -1,4 +1,10 @@
 # Center of Mass and Moments of Inertia for different parts of the Robot:
+## Total mass
+### Two legs: 26.68 kg
+### Two legs and Pelvis: 29 kg
+### Upper body: 21.938 kg
+### Total: 51 kg
+
 
 ## LLeg_Foot_Link:
 ### Parts:
