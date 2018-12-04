@@ -108,3 +108,12 @@ qwheel:
 
 ```
 ![](https://github.com/amin-amani/gazebo_plugin_tutorials/blob/master/doc/robot%20springs.png)
+in this step we can see robot jump after change 
+for config frictions you need to define these tag inside urdf:
+```
+<gazebo reference="LLeg_Foot_Link">
+        <mu1>3</mu1>
+        <mu2>3</mu2>
+        <kp>2000000.0</kp>
+```
+</gazebo>
