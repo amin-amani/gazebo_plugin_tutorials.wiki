@@ -10,7 +10,7 @@ cd ~/surena5/src
 catkin_create_pkg python_publisher std_msgs rospy roscpp
 ```
 in python_publisher folder create scripts/publisher.py 
-change CMake /home/amin/surena5/src/CMakeLists.txt file like this:
+change  /home/amin/surena5/src/CMakeLists.txt file like this:
 ```
 #############
 ## Install ##
