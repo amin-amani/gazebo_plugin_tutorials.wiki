@@ -28,7 +28,7 @@ change  /home/amin/surena5/src/CMakeLists.txt file like this:
 ```
 make project
 ```
-catkin_make
+#user@user: ~/surena5$ rosrun python_publisher publisher.py
 ```
 run and test publisher like this
 ```
