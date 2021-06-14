@@ -26,3 +26,12 @@ change  /home/amin/surena5/src/CMakeLists.txt file like this:
    DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
   )
 ```
+make project
+```
+catkin_make
+```
+run and test publisher like this
+```
+rosrun python_publisher publisher.py 
+```
+
